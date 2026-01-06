@@ -1,0 +1,87 @@
+[
+  {
+     "id": 1,
+  "imageUrl":  "images/mammal_1.jpg",
+  "answer": true,
+  "tag": "mammal",
+  "difficulty": 1,
+  "explain": "哺乳類は脊椎動物なので〇。"
+  },
+  {
+    "id": 2,
+    "imageUrl": "images/mammal_2.jpg",
+    "answer": true,
+    "tag": "mammal",
+    "difficulty": 1,
+    "explain": "哺乳類は脊椎動物なので〇。"
+  },
+  {
+    "id": 3,
+    "imageUrl": "images/mammal_3.jpg",
+    "answer": true,
+    "tag": "mammal",
+    "difficulty": 1,
+    "explain": "哺乳類は脊椎動物なので〇。"
+  },
+  {
+    "id": 4,
+    "imageUrl": "images/bird_1.jpg",
+    "answer": true,
+    "tag": "bird",
+    "difficulty": 1,
+    "explain": "鳥類は脊椎動物なので〇。"
+  },
+  {
+    "id": 5,
+    "imageUrl": "images/bird_2.jpg",
+    "answer": true,
+    "tag": "bird",
+    "difficulty": 1,
+    "explain": "鳥類は脊椎動物なので〇。"
+  },
+  {
+    "id": 6,
+    "imageUrl": "images/insect_1.jpg",
+    "answer": false,
+    "tag": "insect",
+    "difficulty": 2,
+    "explain": "昆虫は脊椎動物ではないため×です。"
+  },
+  {
+    "id": 7,
+    "imageUrl": "images/insect_2.jpg",
+    "answer": false,
+    "tag": "insect",
+    "difficulty": 2,
+    "explain": "昆虫は脊椎動物ではないため×です。"
+  },
+  {
+    "id": 8,
+    "imageUrl": "images/other_2.jpg",
+    "answer": false,
+    "tag": "other",
+    "difficulty": 2,
+    "explain": "本物の動物ではなく、置物なので×です。"
+  },
+  {
+    "id": 9,
+    "imageUrl": "images/other_1.jpg",
+    "answer": false,
+    "tag": "other",
+    "difficulty": 2,
+    "explain": "動物ではなく、菌類なので×です。"
+  },
+  {
+    "id": 10,
+    "imageUrl": "images/tricky_invertebrate_1.jpg",
+    "answer": false,
+    "tag": "tricky_invertebrate",
+    "difficulty": 3,
+    "explain": "棘皮動物で脊椎動物ではないため×です。"
+  }
+]
+
+
+
+
+
